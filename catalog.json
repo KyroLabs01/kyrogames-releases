@@ -489,6 +489,68 @@
           "text": "Banda tocando no palco, fogos quando o clima enche e câmera que corta sozinha."
         }
       ]
+    },
+    {
+      "id": "polvo-mania",
+      "name": "Polvo Mania",
+      "tagline": "Limpe um monte gigante de polvinhos enquanto a live ajuda ou atrapalha.",
+      "category": "Casual",
+      "free": false,
+      "hidden": true,
+      "preview": true,
+      "accent": "#ffb31a",
+      "accent2": "#6a2fd6",
+      "version": "0.1.0",
+      "sizeMB": 2.6,
+      "packageUrl": "https://kyro-licencas-api.kyrogames-backend.workers.dev/download/polvo-mania/polvo-mania-kit-0.1.0.zip",
+      "sha256": "4ca2bd6a850e04174b42f9aa9d5f4df12e1230cc346753691b7463884766d8a7",
+      "node": {
+        "entry": "server.js",
+        "port": 3216,
+        "panel": "/painel/"
+      },
+      "cover": "https://raw.githubusercontent.com/KyroLabs01/kyrogames-releases/main/assets/polvo-mania/capa.webp",
+      "icon": "https://raw.githubusercontent.com/KyroLabs01/kyrogames-releases/main/assets/polvo-mania/capa.webp",
+      "tags": [
+        "Casual",
+        "Feito para TikTok LIVE"
+      ],
+      "plan": "Assinatura KyroGames",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/KyroLabs01/kyrogames-releases/main/assets/polvo-mania/capa.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/KyroLabs01/kyrogames-releases/main/assets/polvo-mania/jogo.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/KyroLabs01/kyrogames-releases/main/assets/polvo-mania/vitoria.jpg"
+        }
+      ],
+      "headline": "Zere o parque e segure a contagem para vencer, com a live inteira mexendo no placar.",
+      "about": [
+        "Você joga em primeira pessoa num parque aquático tomado por 200 milhões de polvinhos. Aspire tudo até zerar e segure 30 segundos de contagem para vencer a rodada.",
+        "Cada presente tem a sua cena: uns ajudam a limpar, outros despejam mais polvinhos no parque. Seguidores e curtidas também mexem no placar.",
+        "O jogo abre em uma janela e o painel em outra, então só a janela do jogo vai para a live. No painel você muda a tabela de presentes, a contagem, a qualidade da imagem e os volumes, e pode simular a live para testar."
+      ],
+      "note": "Teste fechado.",
+      "specs": [
+        {
+          "label": "Categoria",
+          "value": "Casual"
+        },
+        {
+          "label": "Onde roda",
+          "value": "Janela do launcher e OBS"
+        },
+        {
+          "label": "Plataforma",
+          "value": "Windows"
+        }
+      ]
     }
   ]
 }
